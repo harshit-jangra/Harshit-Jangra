@@ -1,11 +1,6 @@
 ## Hi there 👋
 
-
-**harshit-jangra/Harshit-Jangra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on my Second Project 
+- 🔭 I’m currently working on my Second Project ( Workflow automation to save employee's time from creating reports & minimize stakeholder management time along with avoiding performance multiples times a day) 
 
 ### 💻 Tech Stack
 
