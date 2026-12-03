@@ -1,6 +1,9 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on my Second Project ( Workflow automation to save employee's time from creating reports & minimize stakeholder management time along with avoiding performance multiples times a day) 
+- 🔭 I’m currently working on my Second Project which is Workflow automation which will :
+- - save employee's time from creating daily reports.
+  - Minimize stakeholder management & Coordination time.
+  - Minimize checking camapign performance multiples times a day
 
 ### 💻 Tech Stack
 
