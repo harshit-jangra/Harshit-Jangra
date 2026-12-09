@@ -1,9 +1,16 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on my Second Project which is Workflow automation which will :
-  - Save employee's time from creating daily reports.
-  - Minimize stakeholder management & Coordination time.
-  - Minimize checking camapign performance multiples times a day
+🔭 Currently building my second project: **an automated, hourly-refreshing live dashboard for healthcare lead generation ads performance** 
+
+**Purpose**
+- Save the team's time on building daily performance reports by hand
+- Cut down stakeholder follow-ups and coordination
+- Remove the need to check campaign performance several times a day, with alerts that flag problems automatically
+
+**Workflow**
+`Meta Ads API + CRM API → pandas (clean + join) → funnel table → performance alerts → BigQuery → Looker Studio dashboard`
+
+**Stack:** Python · pandas · REST APIs · BigQuery · Looker Studio · GitHub Actions
 
 ### 💻 Tech Stack
 
